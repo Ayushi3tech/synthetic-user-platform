@@ -1,0 +1,8 @@
+section,metric,value
+logic,rule accuracy,100.0
+tradeoff,noise 0.0: accuracy,0.85
+tradeoff,noise 0.35: accuracy,0.82
+tradeoff,noise 0.7: accuracy,0.71
+tradeoff,noise 1.0: accuracy,0.63
+memory,context reduction %,84.0
+memory,contradictions,0.0

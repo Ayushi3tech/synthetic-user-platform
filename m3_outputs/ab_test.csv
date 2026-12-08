@@ -1,0 +1,2 @@
+campaign_A,campaign_B,n_A,n_B,clicks_A,clicks_B,conv_rate_A,conv_rate_B,z,p_value,winner
+C2,C4,1000,1000,251,225,0.178,0.158,1.196,0.2316,no significant difference

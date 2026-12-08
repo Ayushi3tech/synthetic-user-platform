@@ -1,0 +1,4 @@
+users,generate_s,simulate_s,users_per_sec
+250,0.17,0.06,1084
+500,0.29,0.11,1258
+1000,0.48,0.22,1425

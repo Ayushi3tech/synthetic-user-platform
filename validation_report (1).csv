@@ -1,0 +1,8 @@
+check,result,detail
+Funnel never grows from stage to stage,PASS,awareness >= consideration >= ... >= retention
+Same seed gives identical journeys,PASS,200 personas x 6 features run twice
+Tech-savvy personas rate the mobile app higher,PASS,correlation = 0.78 (need > 0.30)
+Price-sensitive personas rate zero-fee savings higher,PASS,correlation = 0.79 (need > 0.30)
+Text analysis agrees with star ratings,PASS,agreement = 100.0% (need > 85%)
+A/B groups are balanced,PASS,"n_A=1000, n_B=1000"
+Features differ in popularity (not all equal),PASS,best-worst average rating gap = 0.31

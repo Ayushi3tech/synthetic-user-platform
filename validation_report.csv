@@ -1,0 +1,10 @@
+check,result,detail
+No logical contradictions inside personas,PASS,0 violations in 300 personas
+Tech skill -> likes mobile app (correlation > 0.4),PASS,correlation 0.85
+Price sensitivity -> cares about fees (correlation > 0.4),PASS,correlation 0.87
+Opposite survey items move in opposite directions (S1 vs S2 < -0.4),PASS,correlation -0.83
+Same survey asked twice gives same answers,PASS,10/10 personas consistent
+Rephrased question keeps the same stance,PASS,10/10 personas consistent
+Personality scores are diverse (std > 0.2),PASS,lowest std 0.28
+Personas are unique (>95% distinct),PASS,300/300 distinct
+At least 8 different customer types,PASS,17 types found

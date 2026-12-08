@@ -1,0 +1,73 @@
+feature,segment,segment_value,avg_rating,would_use_pct
+AI chatbot assistant,age_group,30-44,3.4,42.04
+AI chatbot assistant,age_group,45-59,2.61,7.31
+AI chatbot assistant,age_group,60+,1.92,0.0
+AI chatbot assistant,age_group,<30,4.02,83.05
+Biometric login,age_group,30-44,3.29,36.14
+Biometric login,age_group,45-59,2.72,11.41
+Biometric login,age_group,60+,2.3,1.74
+Biometric login,age_group,<30,3.67,60.88
+Cashback credit card,age_group,30-44,3.45,48.3
+Cashback credit card,age_group,45-59,3.16,31.91
+Cashback credit card,age_group,60+,2.86,14.93
+Cashback credit card,age_group,<30,3.47,51.05
+Instant personal loan,age_group,30-44,3.43,47.41
+Instant personal loan,age_group,45-59,2.84,21.21
+Instant personal loan,age_group,60+,2.18,0.75
+Instant personal loan,age_group,<30,3.73,64.44
+Redesigned mobile app,age_group,30-44,3.51,49.02
+Redesigned mobile app,age_group,45-59,2.58,8.02
+Redesigned mobile app,age_group,60+,1.79,0.0
+Redesigned mobile app,age_group,<30,4.29,94.77
+Zero-fee savings account,age_group,30-44,3.07,25.4
+Zero-fee savings account,age_group,45-59,3.2,28.7
+Zero-fee savings account,age_group,60+,3.36,33.58
+Zero-fee savings account,age_group,<30,3.02,25.52
+AI chatbot assistant,country,France,3.04,35.24
+AI chatbot assistant,country,Germany,3.02,34.71
+AI chatbot assistant,country,Spain,3.02,30.95
+Biometric login,country,France,3.04,29.07
+Biometric login,country,Germany,3.0,28.09
+Biometric login,country,Spain,3.02,27.44
+Cashback credit card,country,France,3.25,37.5
+Cashback credit card,country,Germany,3.24,35.59
+Cashback credit card,country,Spain,3.28,39.94
+Instant personal loan,country,France,3.11,36.45
+Instant personal loan,country,Germany,3.09,35.74
+Instant personal loan,country,Spain,3.07,32.01
+Redesigned mobile app,country,France,3.08,38.86
+Redesigned mobile app,country,Germany,3.08,38.97
+Redesigned mobile app,country,Spain,3.12,37.96
+Zero-fee savings account,country,France,3.12,27.11
+Zero-fee savings account,country,Germany,3.16,27.65
+Zero-fee savings account,country,Spain,3.18,29.27
+AI chatbot assistant,gender,Female,3.05,34.83
+AI chatbot assistant,gender,Male,3.0,32.51
+Biometric login,gender,Female,3.03,28.0
+Biometric login,gender,Male,3.02,28.39
+Cashback credit card,gender,Female,3.26,37.58
+Cashback credit card,gender,Male,3.25,37.72
+Instant personal loan,gender,Female,3.11,36.25
+Instant personal loan,gender,Male,3.07,33.3
+Redesigned mobile app,gender,Female,3.1,39.82
+Redesigned mobile app,gender,Male,3.08,37.43
+Zero-fee savings account,gender,Female,3.16,28.0
+Zero-fee savings account,gender,Male,3.15,28.0
+AI chatbot assistant,tech,high,4.01,82.78
+AI chatbot assistant,tech,low,1.95,0.0
+AI chatbot assistant,tech,medium,2.99,16.06
+Biometric login,tech,high,3.69,62.43
+Biometric login,tech,low,2.27,1.71
+Biometric login,tech,medium,3.01,18.34
+Cashback credit card,tech,high,3.48,50.9
+Cashback credit card,tech,low,2.85,14.53
+Cashback credit card,tech,medium,3.37,43.91
+Instant personal loan,tech,high,3.69,61.83
+Instant personal loan,tech,low,2.23,2.39
+Instant personal loan,tech,medium,3.22,35.88
+Redesigned mobile app,tech,high,4.24,93.41
+Redesigned mobile app,tech,low,1.84,0.17
+Redesigned mobile app,tech,medium,3.04,19.68
+Zero-fee savings account,tech,high,3.02,25.3
+Zero-fee savings account,tech,low,3.4,35.56
+Zero-fee savings account,tech,medium,3.08,24.5

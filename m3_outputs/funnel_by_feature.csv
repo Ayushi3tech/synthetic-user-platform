@@ -1,0 +1,7 @@
+feature_id,feature,exposed,awareness,consideration,trial,adoption,retention,overall_conversion_%
+F1,Redesigned mobile app,2000,1207,746,544,420,331,16.6
+F2,Zero-fee savings account,2000,1180,760,536,383,300,15.0
+F3,AI chatbot assistant,2000,1151,661,386,310,242,12.1
+F4,Cashback credit card,2000,1170,804,472,364,281,14.1
+F5,Biometric login,2000,1161,696,419,305,227,11.3
+F6,Instant personal loan,2000,1157,719,328,245,180,9.0

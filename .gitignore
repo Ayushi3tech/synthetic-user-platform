@@ -1,0 +1,5 @@
+*.db
+_pycache_/
+.env
+Churn_Modelling.csv
+m3_outputs/journeys.csv

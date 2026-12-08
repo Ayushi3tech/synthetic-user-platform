@@ -1,0 +1,14 @@
+criterion,test,value,pass
+Product testing / journeys,Funnel never grows from stage to stage,awareness >= consideration >= ... >= retention,True
+Product testing / journeys,Same seed gives identical journeys,200 personas x 6 features run twice,True
+Product testing / journeys,Tech-savvy personas rate the mobile app higher,correlation = 0.78 (need > 0.30),True
+Product testing / journeys,Price-sensitive personas rate zero-fee savings higher,correlation = 0.79 (need > 0.30),True
+Product testing / journeys,Text analysis agrees with star ratings,agreement = 100.0% (need > 85%),True
+Product testing / journeys,A/B groups are balanced,"n_A=1000, n_B=1000",True
+Product testing / journeys,Features differ in popularity (not all equal),best-worst average rating gap = 0.31,True
+Diversity,Gender share gap vs dataset,0.004,True
+Realism,Country share gap vs dataset,0.004,True
+Realism,Mean age gap vs dataset (years),0.05,True
+Diversity,Min Big Five std dev,0.29,True
+Diversity,Distinct persona combos,89,True
+Consistency,Same seed -> identical journeys,True,True

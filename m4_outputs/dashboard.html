@@ -1,0 +1,184 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Analytics Dashboard</title><style>:root{--bg:#fff;--fg:#1c1c1e;--card:#f2f3f5;--ac:#3b6fd4;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#1b1c1f;--fg:#ececec;--card:#2a2c31;--ac:#7aa2f7}}
+body{margin:0;padding:16px;font:15px system-ui,sans-serif;background:var(--bg);color:var(--fg);max-width:900px;margin:auto}
+h1{font-size:20px}h2{font-size:16px;margin-top:22px}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.k{background:var(--card);padding:10px;border-radius:8px}.k small{display:block;opacity:.7}.k b{font-size:18px}
+.r{display:flex;align-items:center;gap:8px;margin:5px 0}.r span{width:42%;font-size:13px}.r b{width:52px;text-align:right}
+.b{flex:1;background:var(--card);border-radius:4px;height:14px}.b i{display:block;height:100%;background:var(--ac);border-radius:4px}
+.w{overflow-x:auto}table{border-collapse:collapse;font-size:13px}td,th{padding:4px 8px;text-align:left;white-space:nowrap}</style></head><body><h1>Synthetic User Platform - Analytics Dashboard</h1><div class="g"><div class="k"><small>Simulated users</small><b>2,000</b></div><div class="k"><small>Journeys</small><b>12,000</b></div><div class="k"><small>Best feature</small><b>AI chatbot assistant</b></div><div class="k"><small>Tests passed</small><b>13/13</b></div><div class="k"><small>A/B winner</small><b>C2</b></div><div class="k"><small>Targeting uplift</small><b>22.1%</b></div></div>
+<h2>Average feature rating (1-5)</h2><div class="r"><span>AI chatbot assistant</span><div class="b"><i style="width:100%"></i></div><b>3.3</b></div><div class="r"><span>Biometric login</span><div class="b"><i style="width:97%"></i></div><b>3.2</b></div><div class="r"><span>Zero-fee savings account</span><div class="b"><i style="width:97%"></i></div><b>3.2</b></div><div class="r"><span>Redesigned mobile app</span><div class="b"><i style="width:97%"></i></div><b>3.2</b></div><div class="r"><span>Cashback credit card</span><div class="b"><i style="width:93%"></i></div><b>3.0</b></div><div class="r"><span>Instant personal loan</span><div class="b"><i style="width:91%"></i></div><b>3.0</b></div>
+<h2>Journey funnel: % of users reaching "retained"</h2><div class="r"><span>Redesigned mobile app</span><div class="b"><i style="width:90%"></i></div><b>14.7%</b></div><div class="r"><span>Zero-fee savings account</span><div class="b"><i style="width:100%"></i></div><b>16.3%</b></div><div class="r"><span>AI chatbot assistant</span><div class="b"><i style="width:83%"></i></div><b>13.6%</b></div><div class="r"><span>Cashback credit card</span><div class="b"><i style="width:61%"></i></div><b>9.9%</b></div><div class="r"><span>Biometric login</span><div class="b"><i style="width:75%"></i></div><b>12.3%</b></div><div class="r"><span>Instant personal loan</span><div class="b"><i style="width:50%"></i></div><b>8.2%</b></div>
+<h2>Campaign conversion %</h2><div class="r"><span>C1 Save more, pay less</span><div class="b"><i style="width:78%"></i></div><b>18.7%</b></div><div class="r"><span>C2 Your bank in your pocket</span><div class="b"><i style="width:79%"></i></div><b>18.9%</b></div><div class="r"><span>C3 Your money, protected</span><div class="b"><i style="width:100%"></i></div><b>23.9%</b></div><div class="r"><span>C4 Talk to a real person</span><div class="b"><i style="width:66%"></i></div><b>15.8%</b></div><div class="r"><span>C5 Grow your wealth</span><div class="b"><i style="width:64%"></i></div><b>15.3%</b></div>
+<h2>Where users drop off</h2><div class="w"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>drop_stage</th>
+      <th>drop_reason</th>
+      <th>users</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>awareness</td>
+      <td>never noticed the offer</td>
+      <td>4528</td>
+    </tr>
+    <tr>
+      <td>consideration</td>
+      <td>not relevant to their needs</td>
+      <td>2798</td>
+    </tr>
+    <tr>
+      <td>trial</td>
+      <td>too much friction</td>
+      <td>836</td>
+    </tr>
+    <tr>
+      <td>adoption</td>
+      <td>trial did not meet expectations</td>
+      <td>724</td>
+    </tr>
+    <tr>
+      <td>trial</td>
+      <td>worry: privacy/security</td>
+      <td>603</td>
+    </tr>
+    <tr>
+      <td>retention</td>
+      <td>churned after adopting</td>
+      <td>520</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Top complaint themes</h2><div class="r"><span>not relevant</span><div class="b"><i style="width:100%"></i></div><b>4129.0</b></div><div class="r"><span>privacy/security</span><div class="b"><i style="width:49%"></i></div><b>2043.0</b></div><div class="r"><span>cost</span><div class="b"><i style="width:48%"></i></div><b>1989.0</b></div><div class="r"><span>complexity</span><div class="b"><i style="width:27%"></i></div><b>1117.0</b></div><div class="r"><span>trust</span><div class="b"><i style="width:12%"></i></div><b>500.0</b></div>
+<h2>Best campaign per segment (optimization)</h2><div class="w"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>segment</th>
+      <th>campaign_name</th>
+      <th>exp_conv_pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>30-44 / tech high</td>
+      <td>Your bank in your pocket</td>
+      <td>36.4</td>
+    </tr>
+    <tr>
+      <td>30-44 / tech medium</td>
+      <td>Your money, protected</td>
+      <td>23.8</td>
+    </tr>
+    <tr>
+      <td>45-59 / tech low</td>
+      <td>Your money, protected</td>
+      <td>22.3</td>
+    </tr>
+    <tr>
+      <td>45-59 / tech medium</td>
+      <td>Your money, protected</td>
+      <td>24.0</td>
+    </tr>
+    <tr>
+      <td>60+ / tech low</td>
+      <td>Your money, protected</td>
+      <td>25.0</td>
+    </tr>
+    <tr>
+      <td>&lt;30 / tech high</td>
+      <td>Your bank in your pocket</td>
+      <td>37.9</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Validation and realism tests</h2><div class="w"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>criterion</th>
+      <th>test</th>
+      <th>value</th>
+      <th>pass</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Product testing / journeys</td>
+      <td>Funnel never grows from stage to stage</td>
+      <td>awareness &gt;= consideration &gt;= ... &gt;= retention</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Product testing / journeys</td>
+      <td>Same seed gives identical journeys</td>
+      <td>200 personas x 6 features run twice</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Product testing / journeys</td>
+      <td>Tech-savvy personas rate the mobile app higher</td>
+      <td>correlation = 0.78 (need &gt; 0.30)</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Product testing / journeys</td>
+      <td>Price-sensitive personas rate zero-fee savings higher</td>
+      <td>correlation = 0.79 (need &gt; 0.30)</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Product testing / journeys</td>
+      <td>Text analysis agrees with star ratings</td>
+      <td>agreement = 100.0% (need &gt; 85%)</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Product testing / journeys</td>
+      <td>A/B groups are balanced</td>
+      <td>n_A=1000, n_B=1000</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Product testing / journeys</td>
+      <td>Features differ in popularity (not all equal)</td>
+      <td>best-worst average rating gap = 0.31</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Diversity</td>
+      <td>Gender share gap vs dataset</td>
+      <td>0.004</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Realism</td>
+      <td>Country share gap vs dataset</td>
+      <td>0.004</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Realism</td>
+      <td>Mean age gap vs dataset (years)</td>
+      <td>0.05</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Diversity</td>
+      <td>Min Big Five std dev</td>
+      <td>0.29</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Diversity</td>
+      <td>Distinct persona combos</td>
+      <td>89</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Consistency</td>
+      <td>Same seed -&gt; identical journeys</td>
+      <td>True</td>
+      <td>True</td>
+    </tr>
+  </tbody>
+</table></div></body></html>

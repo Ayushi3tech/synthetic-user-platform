@@ -1,0 +1,7 @@
+segment,campaign,exp_conv,campaign_name
+30-44 / tech high,C2,0.36386750972886756,Your bank in your pocket
+30-44 / tech medium,C3,0.2383535006297229,"Your money, protected"
+45-59 / tech low,C3,0.22273812222222222,"Your money, protected"
+45-59 / tech medium,C3,0.23951170465517238,"Your money, protected"
+60+ / tech low,C3,0.250398762371134,"Your money, protected"
+<30 / tech high,C2,0.3789898109027777,Your bank in your pocket
